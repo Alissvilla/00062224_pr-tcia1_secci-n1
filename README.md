@@ -6,7 +6,7 @@ Ejercicio 2
 respuesta es negativa, piense un momento ¿Para qué sirven las etiquetas meta? Busque esa respuesta en la
 introducción teórica de la guía o consulte con una búsqueda de su duda en google.
 
-R// Las etiquetas de HTML posee instrucciones sobre un elemento especifico para mostralo en la página.
+R// Las etiquetas de HTML posee instrucciones sobre un elemento especifico para mostrarlo en la página.
 
 Ejercicio 3
 9. Asegúrese de entender el valor del atributo src de la etiqueta img. ¿Qué pasaría si la imagen esta guardada
